@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Plus, Filter, Edit, Ban, Wallet, TrendingUp, TrendingDown, Calendar, Search } from 'lucide-react';
 
-const API_URL = "http://localhost:5000/transactions";
+const API_URL = "https://money-manager-backend-oofv.onrender.com/transactions";
 
 export default function App() {
   const [transactions, setTransactions] = useState([]);
